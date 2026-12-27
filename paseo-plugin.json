@@ -1,0 +1,7 @@
+{
+  "id": "window-tiling",
+  "name": "Window tiling",
+  "icon": "assets/icon.png",
+  "description": "Tile the Paseo desktop window with keyboard shortcuts.",
+  "requirements": { "paseo": ">=0.22.1", "app": ">0.19.2" }
+}
